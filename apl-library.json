@@ -1,20 +1,20 @@
 {
-  "name": "py3createtorrent",
-  "package": "py3createtorrent",
-  "version": "1.0.0",
-  "title": "مكتبة py3createtorrent للغة APL",
-  "description": "مكتبة py3createtorrent للغة APL. كلمات عربية للغة APL تلف حزمة py3createtorrent.",
-  "entry": "py3createtorrent_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py3createtorrent"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py3createtorrent"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py3createtorrent"
+ "name": "py3createtorrent",
+ "package": "py3createtorrent",
+ "version": "1.0.0",
+ "title": "مكتبة py3createtorrent للغة APL",
+ "description": "إنشاء ملفات التورنت من سطر الأوامر بأسماء عربية: الإعدادات والمقاطع.",
+ "entry": "py3createtorrent_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py3createtorrent"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py3createtorrent"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py3createtorrent"
 }
