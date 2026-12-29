@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة py3createtorrent للغة APL
 
 مكتبة py3createtorrent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py3createtorrent`.
